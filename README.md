@@ -10,6 +10,9 @@ comment ──> stage 1: toxic or not ──┬── not toxic ──> done
                                     └── toxic ──> stage 2: which subtype
 ```
 
+**Live demo:** paste a comment and watch both stages run — see `demo/`, which
+loads the committed pipelines and needs no dataset.
+
 A team project. Contributors are listed in the commit history; this fork
 contains the baseline models, the advanced neural models, and the bias and
 fairness notebook.
@@ -26,9 +29,11 @@ fairness notebook.
 
 ## Data
 
-The Jigsaw data is not redistributed here. `raw_data/README.md` and
-`processed_data/README.md` hold the download links, and the combiner notebook
-fetches and prepares everything.
+The Jigsaw CSVs are committed under `raw_data/`, about 134 MB of them, and
+`raw_data/README.md` and `processed_data/README.md` also hold the download
+links. Kaggle's competition rules restrict redistributing the data, so those
+files are better removed and fetched by the combiner notebook instead; the
+notebook already downloads them.
 
 ```bash
 pip install pandas gdown nltk spacy tqdm scikit-learn xgboost tensorflow gensim tabulate
