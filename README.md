@@ -14,8 +14,9 @@ comment ──> stage 1: toxic or not ──┬── not toxic ──> done
 
 *Recorded against `demo/app.py` running the pipelines committed in `models/`.*
 
-**Live demo:** paste a comment and watch both stages run — see `demo/`, which
-loads the committed pipelines and needs no dataset.
+**Live demo:** `demo/streamlit_app.py` loads the committed pipelines and needs
+no dataset, so it deploys to Streamlit Community Cloud for free. Paste a
+comment and watch both stages run.
 
 A team project. Contributors are listed in the commit history; this fork
 contains the baseline models, the advanced neural models, and the bias and
