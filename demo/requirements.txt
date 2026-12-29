@@ -1,0 +1,5 @@
+gradio>=4.44
+scikit-learn>=1.6,<2   # saved with 1.6.1; newer versions load it with a warning the app suppresses
+joblib>=1.3
+numpy>=1.26
+scipy>=1.11
