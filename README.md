@@ -10,6 +10,10 @@ comment ──> stage 1: toxic or not ──┬── not toxic ──> done
                                     └── toxic ──> stage 2: which subtype
 ```
 
+![Two comments classified, then the threshold raised so a borderline comment is cleared](demo/demo.gif)
+
+*Recorded against `demo/app.py` running the pipelines committed in `models/`.*
+
 **Live demo:** paste a comment and watch both stages run — see `demo/`, which
 loads the committed pipelines and needs no dataset.
 
